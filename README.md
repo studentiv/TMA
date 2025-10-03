@@ -1,16 +1,16 @@
 # tma
 
-A new Flutter project.
+Dart: 3.9.0
+Flutter: 3.35.1
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+Clone the repository
+```bash
+git clone git@github.com:studentiv/TMA.git
+cd TMA
 
-A few resources to get you started if this is your first Flutter project:
+flutter pub get
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+flutter run
+```

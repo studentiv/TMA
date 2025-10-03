@@ -77,7 +77,6 @@ class _ModalSheetState extends State<ModalSheet> {
             onTap: () => Navigator.pop(context),
           ),
         ),
-
         Align(
           alignment: Alignment.bottomCenter,
           child: AnimatedContainer(
